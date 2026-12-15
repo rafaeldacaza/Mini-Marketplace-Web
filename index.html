@@ -1,0 +1,134 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mini Marketplace - Loja virtual de eletrônicos">
+    <title>TechStore | Mini Marketplace</title>
+    <link rel="stylesheet" href="./style.css">
+    <script src="./script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Tech<span>Store</span></div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#vitrine">Produtos</a>
+            <a href="#carrinho">Carrinho 🛒</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="banner" id="inicio">
+            <div>
+                <h1>Tecnologia para transformar seu dia!</h1>
+                <p>Encontre os melhores eletrônicos com ofertas especiais.</p>
+                <a href="#vitrine" class="btn-banner">Ver produtos</a>
+            </div>
+        </section>
+
+        <section class="produtos-container">
+            <h2>Nossos Produtos</h2>
+            <p class="descricao">Confira nossa seleção de eletrônicos.</p>
+
+            <section id="vitrine" class="vitrine">
+                <!-- Produtos gerados pelo JavaScript -->
+            </section>
+        </section>
+
+        <section id="carrinho" class="carrinho">
+            <h2>🛒 Meu Carrinho</h2>
+
+            <div id="lista-carrinho">
+                <!-- Itens gerados pelo JavaScript -->
+            </div>
+
+            <div class="total">
+                <h3>Total: <span id="valor-total">R$ 0,00</span></h3>
+                <button id="btn-finalizar">
+                    Finalizar Compra
+                </button>
+            </div>
+        </section>
+
+        <section id="checkout" class="checkout oculto">
+
+            <h2>Finalizar Pedido</h2>
+
+            <div class="resumo">
+                <h3>Resumo da compra</h3>
+                <p>Valor total:
+                    <strong id="total-checkout">R$ 0,00</strong>
+                </p>
+            </div>
+
+            <form id="form-checkout">
+
+                <h3>Endereço de entrega</h3>
+
+                <div class="campo">
+                    <label for="input-cep">CEP:</label>
+                    <div class="cep-linha">
+                        <input
+                            type="text"
+                            id="input-cep"
+                            placeholder="Ex: 01001000"
+                            maxlength="9"
+                            required
+                        >
+                        <button type="button" id="btn-cep">
+                            Buscar CEP
+                        </button>
+                    </div>
+                </div>
+
+                <p id="mensagem-cep"></p>
+
+                <div class="campo">
+                    <label for="logradouro">Rua:</label>
+                    <input type="text" id="logradouro" required>
+                </div>
+
+                <div class="campo">
+                    <label for="bairro">Bairro:</label>
+                    <input type="text" id="bairro" required>
+                </div>
+
+                <div class="campo">
+                    <label for="cidade">Cidade/UF:</label>
+                    <input type="text" id="cidade" required>
+                </div>
+
+                <div class="campo">
+                    <label for="numero">Número da residência:</label>
+                    <input type="text" id="numero" required>
+                </div>
+
+                <button type="submit" class="btn-confirmar">
+                    Confirmar Pedido
+                </button>
+
+            </form>
+        </section>
+
+        <section id="confirmacao" class="confirmacao oculto">
+            <h2>🎉 Pedido realizado!</h2>
+            <p id="mensagem-confirmacao"></p>
+            <button id="btn-voltar">Voltar à loja</button>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 TechStore - Mini Marketplace</p>
+        <p>Projeto desenvolvido para fins educacionais.</p>
+    </footer>
+
+</body>
+</html>
