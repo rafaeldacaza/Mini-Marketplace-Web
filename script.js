@@ -6,25 +6,25 @@
     const produtos = [
     {
         id: 1,
-        nome: "Fone Bluetooth",
-        preco: 129.90,
-        imagem: "./imagens/fone1.webp"
+        nome: "Super miner menor",
+        preco: 69.67,
+        imagem: "./imagens/menor.png"
     },
     {
         id: 2,
-        nome: "Smartwatch Digital",
-        preco: 199.90,
+        nome: "Dois homens",
+        preco: -99.90,
         imagem: "./imagens/smartwatch.jpg"
     },
     {
         id: 3,
-        nome: "Teclado Mecânico",
-        preco: 249.90,
-        imagem: "./imagens/teclado.jpg"
+        nome: "Semen rider",
+        preco: 1999999999.90,
+        imagem: "./imagens/ichigo.jpg"
     },
     {
         id: 4,
-        nome: "Mouse Gamer",
+        nome: "Mice",
         preco: 89.90,
         imagem: "./imagens/mouse.jpg"
     },
@@ -36,7 +36,7 @@
     },
     {
         id: 6,
-        nome: "Headset Gamer",
+        nome: "Fone de ouvido gay",
         preco: 219.90,
         imagem: "./imagens/headset.jpg"
     }
